@@ -1,5 +1,7 @@
+
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 streamlit
 langchain-core
 langchain-community
-llama-cpp-python
+llama-cpp-python==0.3.38
 huggingface-hub
