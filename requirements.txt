@@ -1,5 +1,5 @@
-
 streamlit
-langchain
 langchain-core
-langchain-huggingface
+langchain-community
+llama-cpp-python
+huggingface-hub
